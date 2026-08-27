@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #333;
+}
+
+
+h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+p {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #34495e;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+    text-align: left;
+    width: 100%;
+    max-width: 450px;
+}
+
+input[type="text"] {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 2px solid #dcdde1;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fff;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+input[type="text"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.2);
+}
+
+
+button {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 6px rgba(52, 152, 219, 0.3);
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #2980b9;
+    box-shadow: 0 6px 12px rgba(41, 128, 185, 0.4);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+section {
+    width: 100%;
+    max-width: 450px;
+}
+
+#resposta {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #3498db;
+    transition: all 0.3s ease;
+}
+
+#resposta h1 {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f1f2f6;
+    padding-bottom: 8px;
+    text-align: left;
+}
+
+#resposta h3 {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+#resposta p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+#resposta small {
+    display: block;
+    font-size: 0.8rem;
+    color: #95a5a6;
+    border-top: 1px solid #f1f2f6;
+    padding-top: 10px;
+}
